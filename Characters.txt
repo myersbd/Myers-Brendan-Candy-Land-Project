@@ -1,0 +1,5 @@
+character name|stamina|gold|candies
+JellyBean_Jane|70|100|Frosty_Fizz,Lucky_Licorice,Fearsome_Fudge,Crimson_Crystal
+Chocolate_Charlie|80|90|Frosty_Fizz,Lucky_Licorice,Fearsome_Fudge,Crimson_Crystal
+Toffee_Todd|90|80|Frosty_Fizz,Lucky_Licorice,Fearsome_Fudge,Crimson_Crystal
+Caramel_Carl|100|70|Frosty_Fizz,Lucky_Licorice,Fearsome_Fudge,Crimson_Crystal
