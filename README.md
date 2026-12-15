@@ -2,6 +2,14 @@
 
 A C++ terminal game for **2–4 players sharing one computer**. Draw colored cards, use candy, and race across 83 tiles to reach the Castle. Built by Brendan Myers for CSCI 1300.
 
+[Download source ZIP](https://github.com/myersbd/Myers-Brendan-Candy-Land-Project/archive/refs/heads/main.zip) · [Build and run](#1-open-the-project-folder) · [See the terminal screenshot](#terminal-screenshot)
+
+## Gameplay preview
+
+This 22-second animated replay uses moves from a real two-player game. The layout and captions are styled for the demo, and routine turns are sped up.
+
+![Animated replay of Alex and Sam choosing characters, drawing cards, and racing to the Castle](docs/gameplay.gif)
+
 ## 1. Open the project folder
 
 Choose **Code → Download ZIP** on GitHub, extract the ZIP, then open a terminal in the folder containing `BoardDriver.cpp`. On Windows, right-click inside that folder and select **Open in Terminal**.
@@ -66,10 +74,17 @@ Use single-word player names. Each player must choose a different character. Cop
 
 On each turn, enter **1** to draw a card, **2** to use candy, or **3** to view stats. Follow any prompts for special tiles. When someone wins, the game writes the results to `GameStats.txt`, replacing the previous results. Press **Ctrl+C** to stop early.
 
+### Terminal screenshot
+
+Alex (1) drew double magenta and lost four gold to candy bandits. Sam (2) is up next. This screenshot shows the game's output in xterm.js. Colors may vary by terminal.
+
+![Terminal showing both players on the board after a double magenta draw and the three menu options for Sam](docs/terminal.png)
+
 ## Troubleshooting
 
 - **No characters appear** — Stop the game and run `dir` (Windows) or `ls` (macOS/Linux). Check that all three data files are listed with the exact names above. If you downloaded an older copy, download the current ZIP and extract it again.
 - **Undefined references or missing headers** — Keep all the project files together and copy the full compile command. Compiling only `BoardDriver.cpp` leaves out the other classes.
+- **The board wraps onto extra lines** — Widen your terminal to at least 82 columns.
 - **Colors appear as symbols** — Use a terminal that supports ANSI colors, such as Windows Terminal.
 
 ## Project files
