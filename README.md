@@ -82,11 +82,7 @@ Alex (1) drew double magenta and lost four gold to candy bandits. Sam (2) is up 
 
 ## Troubleshooting
 
-- **No characters appear** — Stop the game and run `dir` (Windows) or `ls` (macOS/Linux). Check that all three data files are listed with the exact names above. If you downloaded an older copy, download the current ZIP and extract it again.
-- **Undefined references or missing headers** — Keep all the project files together and copy the full compile command. Compiling only `BoardDriver.cpp` leaves out the other classes.
+- **No characters appear** — Stop the game and run `dir` (Windows) or `ls` (macOS/Linux). Check that all three data files are listed with the exact names above.
+- **Compiler or linker errors** — Keep all the project files together and copy the full compile command. Compiling only `BoardDriver.cpp` leaves out the other classes.
 - **The board wraps onto extra lines** — Widen your terminal to at least 82 columns.
 - **Colors appear as symbols** — Use a terminal that supports ANSI colors, such as Windows Terminal.
-
-## Project files
-
-The original upload omitted five files. This version restores them from the original course project. `Player.h` declares the player class, `Colors.h` defines terminal colors, `Deck.h` and `Deck.cpp` handle card draws, and `Characters.txt` lists each character's starting stats and candy. The character and riddle files use LF line endings so the last item on each line reads correctly on macOS and Linux.
